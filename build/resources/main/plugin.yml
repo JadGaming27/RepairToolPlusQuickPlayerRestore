@@ -1,0 +1,19 @@
+name: RepairToolPlusQuickPlayerRestore
+version: '1.0-SNAPSHOT'
+main: com.JadGameDev27.repairToolPlusQuickPlayerRestore.RepairToolPlusQuickPlayerRestore
+api-version: '1.21'
+
+commands:
+  repair:
+    description: Command for repairing broken tools.
+    usage: /<command>
+    permission: RepairToolPlusQuickPlayerRestore.Use
+  qr:
+    description: Quick Recover from dat_old playerdata
+    usage: /<command>
+    permission: RepairToolPlusQuickPlayerRestore.Use
+
+permissions:
+  RepairToolPlusQuickPlayerRestore.Use:
+    description: Permission for using this plugin commands.
+    default: true
