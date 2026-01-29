@@ -1,4 +1,4 @@
-# RepairToolPlusQuickPlayerRestore
+# Repair Tool + Quick Player Restore
 A repair command and quick player restore command!
 
 Usage :
